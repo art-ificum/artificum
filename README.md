@@ -72,6 +72,7 @@ reassigned once by writing to <hello@artificumhub.com>.
 | Unified social credit code | 92370725MAKMHF8F0Q |
 | Registered | 8 September 2026 |
 | Registration authority | 昌乐县市场监督管理局 (Changle County Market Supervision Administration) |
+| How the business operates | Online-only, no storefront: sold and delivered directly through artificumhub.com. Registered premises: Changle County, Weifang, Shandong, PRC |
 | Contact | <hello@artificumhub.com> |
 
 The registration can be checked independently at the National Enterprise Credit
