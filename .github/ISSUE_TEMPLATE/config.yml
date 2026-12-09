@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Licence, delivery or refund
+    url: https://artificumhub.com/refund
+    about: Use email for anything tied to an order — hello@artificumhub.com
+  - name: Install and setup guide
+    url: https://artificumhub.com/docs/install/
+    about: Step-by-step install, provider setup and first run

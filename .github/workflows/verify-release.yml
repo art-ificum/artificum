@@ -1,0 +1,33 @@
+name: verify published release
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch live manifest
+        run: curl -fsS https://artificumhub.com/api/release/latest -o manifest.json
+      - name: Compare manifest with SHA256SUMS.txt
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import json, sys
+          m = json.load(open("manifest.json"))
+          want = m["sha256"].lower()
+          size = int(m["size"])
+          version = m["version"]
+          line = open("SHA256SUMS.txt").read().split()
+          have = line[0].lower()
+          print(f"manifest: {version} {size} bytes {want}")
+          print(f"repo    : {have}")
+          if want != have:
+              sys.exit(f"checksum mismatch: manifest {want} != SHA256SUMS.txt {have}")
+          if f"Artificum_{version}_Gumroad.zip" not in line[1]:
+              sys.exit(f"filename mismatch: {line[1]} does not match {version}")
+          print("ok: live manifest and repository checksum agree")
+          PY

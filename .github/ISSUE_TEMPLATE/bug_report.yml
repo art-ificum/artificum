@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the app did not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For licence, delivery or refund problems please email hello@artificumhub.com instead —
+        those need your order reference and should not be posted publicly.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: From Help → About
+      placeholder: v1.0.13
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2 64-bit
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error text or log
+      description: Paste any message the app showed, or the relevant lines from the log folder
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: model
+    attributes:
+      label: Model provider and model
+      placeholder: DeepSeek / deepseek-chat
+    validations:
+      required: false
