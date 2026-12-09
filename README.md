@@ -56,6 +56,18 @@ The result must match the `sha256` field returned by
 <https://artificumhub.com/api/release/latest> and the value in that version's release note.
 If it does not match, delete the file and download again.
 
+## Antivirus
+
+`Artificum_v1.0.13.exe` is scanned by 70 engines on VirusTotal:
+<https://www.virustotal.com/gui/file/b21934928f81d167aed5f7b15f9138d2fd601febcac3777f4e8de2516b903514>
+
+67 read clean. The three that flag it - Bkav (`W32.Malware.328244C2`), CrowdStrike
+(`win/malicious_confidence_70% (D)`) and APEX (`Malicious`) - are matching the generic
+machine-learning signature for an unsigned PyInstaller build, not a named malware family.
+The build carries correct version metadata (ProductName, CompanyName, FileVersion 1.0.13.0)
+and is not UPX-packed. The fix is a code-signing certificate; until then the SHA-256 above
+is the verification path.
+
 ## Licence and refunds
 
 Commercial licence, one payment per licence, 12 months of updates, one machine.
