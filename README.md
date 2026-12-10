@@ -49,7 +49,7 @@ so the download can be checked independently of the publisher prompt.
 ## Verifying a download
 
 ```powershell
-Get-FileHash .\Artificum_v1.0.13_Gumroad.zip -Algorithm SHA256
+Get-FileHash .\Artificum_v1.0.23_Gumroad.zip -Algorithm SHA256
 ```
 
 The result must match the `sha256` field returned by
@@ -58,13 +58,15 @@ If it does not match, delete the file and download again.
 
 ## Antivirus
 
-`Artificum_v1.0.13.exe` is scanned by 70 engines on VirusTotal:
-<https://www.virustotal.com/gui/file/b21934928f81d167aed5f7b15f9138d2fd601febcac3777f4e8de2516b903514>
+`Artificum_v1.0.23.exe` is scanned by 74 engines on VirusTotal:
+<https://www.virustotal.com/gui/file/286534f683f931f918f855d5e842b23836782d282982b2d72be856a5c8bb148c>
 
-67 read clean. The three that flag it - Bkav (`W32.Malware.328244C2`), CrowdStrike
+57 read clean. The three that flag it - Bkav (`W32.Malware.C9D687BB`), CrowdStrike
 (`win/malicious_confidence_70% (D)`) and APEX (`Malicious`) - are matching the generic
 machine-learning signature for an unsigned PyInstaller build, not a named malware family.
-The build carries correct version metadata (ProductName, CompanyName, FileVersion 1.0.13.0)
+The rest of the engines timed out or could not parse the file.
+
+The build carries correct version metadata (ProductName, CompanyName, FileVersion 1.0.23.0)
 and is not UPX-packed. The fix is a code-signing certificate; until then the SHA-256 above
 is the verification path.
 
