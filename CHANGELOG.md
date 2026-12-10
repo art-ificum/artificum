@@ -2,6 +2,19 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## v1.0.25 - 2026-12-10
+
+### Changed
+- The default model is now DeepSeek Chat (`https://api.deepseek.com`). DeepSeek signs up
+  worldwide with an email address, so a fresh install outside China produces documents on the
+  first run without editing settings. The Zhipu GLM-4-Flash preset is still there, second in
+  the provider list.
+- Checkout is PayPal only. Cards still work: PayPal processes them in an embedded frame on the
+  checkout page. The Waffo payment webhook has been removed from the site.
+
+### Fixed
+- Provider presets are ordered international-first, so the default and the list agree.
+
 ## v1.0.13 — 2026-12-09
 
 ### Changed
