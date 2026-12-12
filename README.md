@@ -23,7 +23,7 @@ instructions and issue tracking. Application source code is not published here.
 
 22 roles ship in the box (owner, trade SOHO, accountant, and 19 more), plus a workflow
 canvas for chaining steps. There is no cloud account and no subscription: one licence,
-one machine, 12 months of updates.
+one machine.
 
 ## System requirements
 
@@ -49,7 +49,7 @@ so the download can be checked independently of the publisher prompt.
 ## Verifying a download
 
 ```powershell
-Get-FileHash .\Artificum_v1.0.25_Gumroad.zip -Algorithm SHA256
+Get-FileHash .\Artificum_v1.0.27_Gumroad.zip -Algorithm SHA256
 ```
 
 The result must match the `sha256` field returned by
@@ -58,7 +58,8 @@ If it does not match, delete the file and download again.
 
 ## Antivirus
 
-`Artificum_v1.0.25.exe` is scanned by 74 engines on VirusTotal:
+Every build is submitted to VirusTotal before it is published; the report link is added here
+when the scan completes. The most recent full public scan is for v1.0.25:
 <https://www.virustotal.com/gui/file/acc71eec0fa8e21027da417c94b055706d7cd91389b9c35cdf9830be078283b1>
 
 65 read clean. The three that flag it - Bkav (`W32.Malware.D8B14189`), CrowdStrike
@@ -66,16 +67,16 @@ If it does not match, delete the file and download again.
 machine-learning signature for an unsigned PyInstaller build, not a named malware family.
 The remaining engines timed out or could not parse the file.
 
-The build carries correct version metadata (ProductName, CompanyName, FileVersion 1.0.25.0)
+The build carries correct version metadata (ProductName, CompanyName, FileVersion)
 and is not UPX-packed. The fix is a code-signing certificate; until then the SHA-256 above
 is the verification path.
 
 ## Licence and refunds
 
-Commercial licence, one payment per licence, 12 months of updates, one machine.
-14-day refund, no reason required — see <https://artificumhub.com/terms> and
-<https://artificumhub.com/refund>. The licence is bound to one machine and can be
-reassigned once by writing to <hello@artificumhub.com>.
+Commercial licence: one payment per licence, one machine, no subscription and no automatic
+renewal. The licence is bound to one machine and can be reassigned once by writing to
+<hello@artificumhub.com>. Refund requests are handled case by case against the policy at
+<https://artificumhub.com/refund>; the binding terms are at <https://artificumhub.com/terms>.
 
 ## Publisher
 
