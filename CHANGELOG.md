@@ -2,6 +2,13 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## v1.0.27 - 2026-12-12
+
+### Changed
+- Interface wording, translations and the in-app guide were revised across the 16 interface
+  languages. Application behaviour, file formats and licence terms are unchanged.
+- v1.0.26 was an internal build and was not published.
+
 ## v1.0.25 - 2026-12-10
 
 ### Changed
