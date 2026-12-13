@@ -2,6 +2,25 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## v1.0.35 - 2026-12-13
+
+### Changed
+- The desktop app is now free to download. Pro is an optional one-time purchase made inside
+  the app; there is no subscription and no automatic renewal.
+- Checkout now uses one "去支付" / "Continue to payment" button followed by a dedicated payment
+  method page. The first purchase screen no longer shows two payment buttons with the same
+  error message.
+- The purchase window and settings were simplified: common settings are separated from the
+  full settings list, and the purchase screen follows the lighter plan-card layout.
+- The website is now an introduction and download channel only. Web checkout is removed;
+  `/checkout` redirects to `/download`.
+- Added a Microsoft Store MSIX build channel in addition to the direct download.
+
+### Fixed
+- Fixed the desktop payment API being blocked by Cloudflare.
+- Fixed the purchase screen's payment entry so choosing Pro leads to the payment method page
+  instead of showing the same provider error on both buttons.
+
 ## v1.0.27 - 2026-12-12
 
 ### Changed
