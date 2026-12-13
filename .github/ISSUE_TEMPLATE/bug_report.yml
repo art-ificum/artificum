@@ -12,7 +12,7 @@ body:
     attributes:
       label: Version
       description: From Help → About
-      placeholder: v1.0.13
+      placeholder: v1.0.35
     validations:
       required: true
   - type: input
