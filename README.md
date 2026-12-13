@@ -1,82 +1,63 @@
-# Artificum — desktop AI workforce for Windows
+# Artificum — Windows desktop AI workforce
 
-Artificum is a Windows desktop app that turns a folder of invoices into a reconciled
-Excel ledger, and a meeting recording into minutes plus an action list. Everything runs
-on your own machine: files are read locally and written to a folder you pick.
+Artificum is a Windows desktop app that turns a folder of invoices into a reconciled Excel ledger, a meeting recording into minutes plus an action list, and a prompt into DOCX, XLSX, PDF or CSV files. Files are processed locally and written to the folder you choose.
 
 - Website: <https://artificumhub.com>
+- Free download: <https://artificumhub.com/download/>
 - Documentation: <https://artificumhub.com/docs/install/>
-- Latest release: see [Releases](../../releases)
+- Latest version: **v1.0.35**
+- Release manifest: <https://artificumhub.com/api/release/latest>
 - Support: <hello@artificumhub.com>
 
-This repository is the **public release and verification channel** for a commercial,
-closed-source application. It contains release notes, checksums, verification
-instructions and issue tracking. Application source code is not published here.
+This repository is the **public release and verification channel** for a commercial, closed-source application. It contains release notes, checksums, verification instructions and issue tracking. Application source code is not published here.
+
+## Current release
+
+**v1.0.35** is the current Windows build. The core app is free to download and use. Pro is an optional one-time upgrade purchased inside the app; there is no subscription and no automatic renewal. The Microsoft Store build is submitted separately and may appear later than the direct download.
+
+SHA-256: af960fbf1c841503695b16028ddac543b2c055f6ea4dfb025a483f3345d7d79c
+Size: 347,387,374 bytes
+Release notes: <https://github.com/art-ificum/artificum/releases>
 
 ## What the app does
 
 | Job | Input | Output |
 | --- | --- | --- |
-| Invoice ledger | a folder of invoices / receipts (images or PDF) | `invoice-ledger.xlsx` + a "to review" sheet for anything it could not read |
-| Meeting minutes | an audio or video recording | `meeting-minutes.docx` + `actions.csv` |
-| Documents | a prompt in the composer | `.docx` / `.xlsx` / `.pdf` / `.csv` written to your output folder |
+| Invoice ledger | a folder of invoices or receipts (images or PDF) | invoice-ledger.xlsx plus a review sheet for anything it could not read |
+| Meeting minutes | an audio or video recording | meeting-minutes.docx plus actions.csv |
+| Documents | a prompt in the composer | DOCX, XLSX, PDF or CSV written to your output folder |
 
-22 roles ship in the box (owner, trade SOHO, accountant, and 19 more), plus a workflow
-canvas for chaining steps. There is no cloud account and no subscription: one licence,
-one machine.
+22 roles ship in the box (owner, trade SOHO, accountant, and 19 more), plus a workflow canvas for chaining steps. There is no cloud account and no subscription.
 
 ## System requirements
 
 - Windows 10 or 11, 64-bit
-- ~1.0 GB of disk space after unpacking
-- An API key from a model provider of your choice (OpenAI, DeepSeek, Groq or Z.ai);
-  the key is stored locally and calls go from your machine to that provider
+- About 1.0 GB of disk space after unpacking
+- An API key from a model provider of your choice (OpenAI, DeepSeek, Groq or Z.ai); the key is stored locally and calls go from your machine to that provider
 
 ## Installing
 
-1. Download the release zip from [Releases](../../releases).
-2. Verify it — see [docs/verify.md](docs/verify.md). Never run an unsigned build you
-   have not checked.
-3. Unpack the zip into a folder of your choice. Keep `Artificum.exe` and the `_internal`
-   folder together.
-4. Run `Artificum.exe`. On first launch the setup guide asks for a model provider key.
-5. Activate with the licence token from your purchase email.
-
-Windows SmartScreen will show "unknown publisher" until a code-signing certificate is
-installed. The expected hashes are published in `SHA256SUMS.txt` and in every release note
-so the download can be checked independently of the publisher prompt.
+1. Download the current build from <https://artificumhub.com/download/>.
+2. Verify it with the SHA-256 above or the manifest. Do not run an unsigned build you have not checked.
+3. Unpack the zip into a folder of your choice. Keep Artificum.exe and the _internal folder together.
+4. Run Artificum.exe. On first launch the setup guide asks for a model provider key.
+5. The free core starts without a licence token. Pro is an optional one-time purchase inside the app.
 
 ## Verifying a download
 
-```powershell
-Get-FileHash .\Artificum_v1.0.27_Gumroad.zip -Algorithm SHA256
-```
+Compare the file hash with the current release hash. In PowerShell:
 
-The result must match the `sha256` field returned by
-<https://artificumhub.com/api/release/latest> and the value in that version's release note.
-If it does not match, delete the file and download again.
+    Get-FileHash .\Artificum_v1.0.35.zip -Algorithm SHA256
 
-## Antivirus
+The result must match af960fbf1c841503695b16028ddac543b2c055f6ea4dfb025a483f3345d7d79c. You can also read the hash from <https://artificumhub.com/api/release/latest> or SHA256SUMS.txt. If it does not match, delete the file and download again.
 
-Every build is submitted to VirusTotal before it is published; the report link is added here
-when the scan completes. The most recent full public scan is for v1.0.25:
-<https://www.virustotal.com/gui/file/acc71eec0fa8e21027da417c94b055706d7cd91389b9c35cdf9830be078283b1>
+## Antivirus and SmartScreen
 
-65 read clean. The three that flag it - Bkav (`W32.Malware.D8B14189`), CrowdStrike
-(`win/malicious_confidence_70% (D)`) and APEX (`Malicious`) - are matching the generic
-machine-learning signature for an unsigned PyInstaller build, not a named malware family.
-The remaining engines timed out or could not parse the file.
-
-The build carries correct version metadata (ProductName, CompanyName, FileVersion)
-and is not UPX-packed. The fix is a code-signing certificate; until then the SHA-256 above
-is the verification path.
+The build is an unsigned PyInstaller package. Some antivirus engines may report generic machine-learning signatures for unsigned PyInstaller builds; these are not named malware families. Windows SmartScreen may show “unknown publisher” until a code-signing certificate is installed. Use the SHA-256 above to verify the file independently of the publisher prompt.
 
 ## Licence and refunds
 
-Commercial licence: one payment per licence, one machine, no subscription and no automatic
-renewal. The licence is bound to one machine and can be reassigned once by writing to
-<hello@artificumhub.com>. Refund requests are handled case by case against the policy at
-<https://artificumhub.com/refund>; the binding terms are at <https://artificumhub.com/terms>.
+The core app is free. Pro is a one-time upgrade, one payment per licence, one machine, no subscription and no automatic renewal. The licence is bound to one machine and can be reassigned once by writing to <hello@artificumhub.com>. Refund requests are handled case by case against the policy at <https://artificumhub.com/refund>; the binding terms are at <https://artificumhub.com/terms>.
 
 ## Publisher
 
@@ -90,12 +71,10 @@ renewal. The licence is bound to one machine and can be reassigned once by writi
 | How the business operates | Online-only, no storefront: sold and delivered directly through artificumhub.com. Registered premises: Changle County, Weifang, Shandong, PRC |
 | Contact | <hello@artificumhub.com> |
 
-The registration can be checked independently at the National Enterprise Credit
-Information Publicity System (<https://www.gsxt.gov.cn>) using the credit code above.
+The registration can be checked independently at the National Enterprise Credit Information Publicity System (<https://www.gsxt.gov.cn>) using the credit code above.
 
 ## Reporting a problem
 
 - Bugs and feature requests: open an issue using the templates.
-- Security reports: see [SECURITY.md](SECURITY.md) — please do not open a public issue.
-- Licence, refund and delivery problems: <hello@artificumhub.com> (answered within one
-  business day).
+- Security reports: see SECURITY.md — please do not open a public issue.
+- Licence, refund and delivery problems: <hello@artificumhub.com> (answered within one business day).
