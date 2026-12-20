@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon-256.png" width="112" height="112" alt="Artificum icon"></p>
+
 # Artificum — Windows desktop AI workforce
 
 Artificum is a Windows desktop app that turns a folder of invoices into a reconciled Excel ledger, a meeting recording into minutes plus an action list, and a prompt into DOCX, XLSX, PDF or CSV files. Files are processed locally and written to the folder you choose.
