@@ -2,6 +2,13 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## Windows v1.0.15 - 2026-12-21
+
+- Email sign-in now offers a new code when the previous one expires.
+- An incorrect verification code is selected for replacement automatically, and more pasted code formats are accepted.
+
+[Release notes and download checksum](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.15)
+
 ## Windows v1.0.14 - 2026-12-21
 
 - Switch between Staff and Build workflow with less delay and a single active highlight.
