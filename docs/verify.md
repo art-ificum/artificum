@@ -1,40 +1,23 @@
-# Verifying a download
+# Verify a Windows download
 
-Every release publishes three independent statements of the same fact:
+Download the complete ZIP from the [official download page](https://artificumhub.com/download/). The automatically generated GitHub source archives contain documentation. The in-app updater can also receive a different package for compatibility with older versions.
 
-1. `SHA256SUMS.txt` in this repository
-2. the release note for that version
-3. the live manifest at <https://artificumhub.com/api/release/latest>
+## Check the standard Windows ZIP
 
-## 1. Get the manifest
+Open PowerShell in the download folder. If you renamed the ZIP, update the filename on the first line. This check reads the public [release manifest](https://artificumhub.com/api/release/latest) and compares the byte count and SHA-256. It does not execute or change the file.
 
 ```powershell
-curl.exe -s https://artificumhub.com/api/release/latest
+$file = Get-Item -LiteralPath '.\Artificum_Windows.zip' -ErrorAction Stop
+$release = Invoke-RestMethod -Uri 'https://artificumhub.com/api/release/latest' -ErrorAction Stop
+$digest = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256 -ErrorAction Stop).Hash
+if ($file.Length -ne $release.size -or $digest -ne $release.sha256) {
+    throw 'The ZIP does not match the current Windows release. Stop and check the version.'
+}
+"ZIP matches the current Windows release $($release.version)"
 ```
 
-```json
-{"version":"v1.0.35","sha256":"af960fbf1c841503695b16028ddac543b2c055f6ea4dfb025a483f3345d7d79c","size":347387374,"notes":"v1.0.35 · 支付入口改为单按钮，新增支付方式页；修复桌面端支付接口被 Cloudflare 拦截","releasedAt":"2026-12-13T13:15:58+08:00"}
-```
+The current Windows build is unsigned. A matching digest confirms consistency with the manifest. It does not establish publisher identity.
 
-## 2. Hash your file
+## If the file does not match
 
-```powershell
-Get-FileHash .\Artificum_v1.0.35.zip -Algorithm SHA256
-(Get-Item .\Artificum_v1.0.35.zip).Length
-```
-
-Both the hash and the byte count must match the manifest. A truncated download is the most
-common reason for a mismatch — delete the file and download again from
-<https://artificumhub.com/download/>.
-
-## 3. Check the signature of the licence, not just the file
-
-Activation tokens are Ed25519-signed. The desktop app verifies the signature against the
-public key baked into the build, so a modified token is rejected at activation. The update
-manifest is fetched over TLS from `artificumhub.com` and the downloaded archive is checked
-against the `sha256` in that manifest before the updater runs it.
-
-## 4. If the hash does not match
-
-Do not run the file. Delete it, download again from <https://artificumhub.com/download/>,
-and if it still mismatches write to <hello@artificumhub.com> with the hash you got.
+Keep the ZIP closed. A newer release may have appeared since your download. Compare the [release notes](https://github.com/art-ificum/artificum/releases) for the exact version, or download the current ZIP again. If the mismatch persists, send the version, byte count and digest to <hello@artificumhub.com>. Keep passwords, API keys and sign-in codes private.
