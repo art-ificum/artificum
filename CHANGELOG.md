@@ -2,6 +2,18 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
+## Windows v1.0.14 - 2026-12-21
+
+- Switch between Staff and Build workflow with less delay and a single active highlight.
+- Improved email session saving on Windows and fixed a stalled Pro price display.
+- Open Subscription from your profile and Referrals from Settings.
+
+[Release notes and download checksum](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.14)
+
+## Earlier releases
+
+These historical entries use a different version sequence. Check the [current manifest](https://artificumhub.com/api/release/latest) before installing.
+
 ## v1.0.35 - 2026-12-13
 
 ### Changed

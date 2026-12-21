@@ -1,65 +1,42 @@
 <p align="center"><img src="assets/icon-256.png" width="112" height="112" alt="Artificum icon"></p>
 
-# Artificum — Windows desktop AI workforce
+# Artificum for Windows
 
-Artificum is a Windows desktop app that turns a folder of invoices into a reconciled Excel ledger, a meeting recording into minutes plus an action list, and a prompt into DOCX, XLSX, PDF or CSV files. Files are processed locally and written to the folder you choose.
+Review invoices before they go into Excel. Start with five fictional invoices, flag a duplicate and a mismatched total, then export the three verified rows.
 
-- Website: <https://artificumhub.com>
-- Free download: <https://artificumhub.com/download/>
-- Documentation: <https://artificumhub.com/docs/install/>
-- Latest version: **v1.0.35**
-- Release manifest: <https://artificumhub.com/api/release/latest>
-- Support: <hello@artificumhub.com>
+[Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Latest release notes](https://github.com/art-ificum/artificum/releases/latest)
 
-This repository is the **public release and verification channel** for a commercial, closed-source application. It contains release notes, checksums, verification instructions and issue tracking. Application source code is not published here.
+This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
 
-## Current release
+## What can I do with it?
 
-**v1.0.35** is the current Windows build. The core app is free to download and use. Pro is an optional one-time upgrade purchased inside the app; there is no subscription and no automatic renewal. The Microsoft Store build is submitted separately and may appear later than the direct download.
+| Start with | Produce |
+| --- | --- |
+| Invoice PDFs or photos | An Excel ledger and a list of items to review |
+| Orders and payment records | A reconciliation report |
+| A meeting recording | Minutes and assigned follow-ups |
+| Repeated office tasks | A workflow you can run again |
 
-SHA-256: af960fbf1c841503695b16028ddac543b2c055f6ea4dfb025a483f3345d7d79c
-Size: 347,387,374 bytes
-Release notes: <https://github.com/art-ificum/artificum/releases>
+## Install and verify
 
-## What the app does
+[Windows v1.0.14](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.14) was released on 2026-12-21. Earlier builds used a different numbering sequence. Use the release date and manifest to identify the latest download.
 
-| Job | Input | Output |
-| --- | --- | --- |
-| Invoice ledger | a folder of invoices or receipts (images or PDF) | invoice-ledger.xlsx plus a review sheet for anything it could not read |
-| Meeting minutes | an audio or video recording | meeting-minutes.docx plus actions.csv |
-| Documents | a prompt in the composer | DOCX, XLSX, PDF or CSV written to your output folder |
+1. Download the Windows ZIP and open the [current release manifest](https://artificumhub.com/api/release/latest). Check the version, file size and SHA-256 for your download.
+2. From the download folder, run the command below in PowerShell. If the digest differs, stop and check the release details. The current build is unsigned. A matching hash does not verify publisher identity.
+3. Extract the entire ZIP. Keep `Artificum.exe` and `_internal` together.
+4. Open `Artificum.exe`. Try the sample before signing in. Enter your email and the latest six-digit code to create or access your account.
 
-22 roles ship in the box (owner, trade SOHO, accountant, and 19 more), plus a workflow canvas for chaining steps. There is no cloud account and no subscription.
+```powershell
+Get-FileHash .\Artificum_Windows.zip -Algorithm SHA256
+```
 
-## System requirements
+## Free and Pro
 
-- Windows 10 or 11, 64-bit
-- About 1.0 GB of disk space after unpacking
-- An API key from a model provider of your choice (OpenAI, DeepSeek, Groq or Z.ai); the key is stored locally and calls go from your machine to that provider
+Local invoice checks and Excel export are free and need no model key. Open **Subscription** from your profile for the current Pro offer. Pro currently costs US$19.90 once for lifetime access on up to three PCs, with periodic online verification and no automatic renewal.
 
-## Installing
+Online AI requires your own API key. Your chosen provider receives relevant inputs and may charge for usage. Pro includes no model credits.
 
-1. Download the current build from <https://artificumhub.com/download/>.
-2. Verify it with the SHA-256 above or the manifest. Do not run an unsigned build you have not checked.
-3. Unpack the zip into a folder of your choice. Keep Artificum.exe and the _internal folder together.
-4. Run Artificum.exe. On first launch the setup guide asks for a model provider key.
-5. The free core starts without a licence token. Pro is an optional one-time purchase inside the app.
-
-## Verifying a download
-
-Compare the file hash with the current release hash. In PowerShell:
-
-    Get-FileHash .\Artificum_v1.0.35.zip -Algorithm SHA256
-
-The result must match af960fbf1c841503695b16028ddac543b2c055f6ea4dfb025a483f3345d7d79c. You can also read the hash from <https://artificumhub.com/api/release/latest> or SHA256SUMS.txt. If it does not match, delete the file and download again.
-
-## Antivirus and SmartScreen
-
-The build is an unsigned PyInstaller package. Some antivirus engines may report generic machine-learning signatures for unsigned PyInstaller builds; these are not named malware families. Windows SmartScreen may show “unknown publisher” until a code-signing certificate is installed. Use the SHA-256 above to verify the file independently of the publisher prompt.
-
-## Licence and refunds
-
-The core app is free. Pro is a one-time upgrade, one payment per licence, one machine, no subscription and no automatic renewal. The licence is bound to one machine and can be reassigned once by writing to <hello@artificumhub.com>. Refund requests are handled case by case against the policy at <https://artificumhub.com/refund>; the binding terms are at <https://artificumhub.com/terms>.
+[Installation guide](https://artificumhub.com/docs/install/) · [Terms](https://artificumhub.com/terms) · [Refund policy](https://artificumhub.com/refund)
 
 ## Publisher
 

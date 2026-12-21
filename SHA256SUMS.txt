@@ -1,2 +1,3 @@
+89471bdf91f931dcd45984ac1038ce979b2b4fa9b5e31b6aec435dd1fdc5ec60  Artificum_Windows.zip
 af960fbf1c841503695b16028ddac543b2c055f6ea4dfb025a483f3345d7d79c  Artificum_v1.0.35.zip
 927197f5de6a1b365a0f0dff1148d83b6f6ff8a3d36f1ed3645fd7ff8db8f719  Artificum_v1.0.27_Gumroad.zip
