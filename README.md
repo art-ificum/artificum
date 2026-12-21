@@ -19,7 +19,7 @@ This repository contains release documentation and issue tracking for a closed-s
 
 ## Install and verify
 
-[Windows v1.0.14](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.14) was released on 2026-12-21. Earlier builds used a different numbering sequence. Use the release date and manifest to identify the latest download.
+[Windows v1.0.15](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.15) was released on 2026-12-21. Earlier builds used a different numbering sequence. Use the release date and manifest to identify the latest download.
 
 1. Download the Windows ZIP and open the [current release manifest](https://artificumhub.com/api/release/latest). Check the version, file size and SHA-256 for your download.
 2. From the download folder, run the command below in PowerShell. If the digest differs, stop and check the release details. The current build is unsigned. A matching hash does not verify publisher identity.
