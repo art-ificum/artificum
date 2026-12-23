@@ -20,4 +20,4 @@ The current Windows build is unsigned. A matching digest confirms consistency wi
 
 ## If the file does not match
 
-Keep the ZIP closed. A newer release may have appeared since your download. Compare the [release notes](https://github.com/art-ificum/artificum/releases) for the exact version, or download the current ZIP again. If the mismatch persists, send the version, byte count and digest to <hello@artificumhub.com>. Keep passwords, API keys and sign-in codes private.
+Keep the ZIP closed. A newer release may have appeared since your download. Check the live [release manifest](https://artificumhub.com/api/release/latest) and [official download page](https://artificumhub.com/download/) for the current version, byte count and SHA-256, or download the current ZIP again. GitHub release notes are historical and may lag behind the manifest. If the mismatch persists, send the version, byte count and digest to <hello@artificumhub.com>. Keep passwords, API keys and sign-in codes private.

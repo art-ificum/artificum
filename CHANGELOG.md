@@ -2,12 +2,22 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
+The authoritative current release, byte count and SHA-256 are published at <https://artificumhub.com/api/release/latest>. GitHub release notes are historical documentation and may lag behind the manifest.
+
+## Windows v1.0.17 - 2026-12-22
+
+- Security update: removed development-only sign-in test bypasses from packaged Windows builds; email sign-in is required before entering the workspace.
+- Stability fix: resolved a Microsoft .NET Framework message on exit.
+- Store launcher fix: verifies the bundled local models and version marker on first launch, repairs a missing or truncated bundled model, and does not reinitialize models on repeat launches.
+
+[Current release manifest](https://artificumhub.com/api/release/latest) · [Official Windows download](https://artificumhub.com/download/)
+
 ## Windows v1.0.15 - 2026-12-21
 
 - Email sign-in now offers a new code when the previous one expires.
 - An incorrect verification code is selected for replacement automatically, and more pasted code formats are accepted.
 
-[Release notes and download checksum](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.15)
+Historical entry. Current release manifest: <https://artificumhub.com/api/release/latest>
 
 ## Windows v1.0.14 - 2026-12-21
 
@@ -15,7 +25,7 @@ All notable changes to the Artificum desktop application. Versions follow `vMAJO
 - Improved email session saving on Windows and fixed a stalled Pro price display.
 - Open Subscription from your profile and Referrals from Settings.
 
-[Release notes and download checksum](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.14)
+Historical entry. Current release manifest: <https://artificumhub.com/api/release/latest>
 
 ## Earlier releases
 
@@ -85,7 +95,7 @@ These historical entries use a different version sequence. Check the [current ma
 ## v1.0.11 — 2026-12-08
 
 ### Added
-- Licence activation bound to one machine, reassignable once on request.
+- Machine-bound licence activation was introduced in this early build; current licensing is account-based and devices are managed in the app under Account and devices.
 - In-app updater reading the signed release manifest.
 
 ## v1.0.10 — 2026-12-07

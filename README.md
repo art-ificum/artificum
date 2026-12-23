@@ -4,7 +4,7 @@
 
 Review invoices before they go into Excel. Start with five fictional invoices, flag a duplicate and a mismatched total, then export the three verified rows.
 
-[Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Latest release notes](https://github.com/art-ificum/artificum/releases/latest)
+[Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/latest)
 
 This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
 
@@ -19,9 +19,9 @@ This repository contains release documentation and issue tracking for a closed-s
 
 ## Install and verify
 
-[Windows v1.0.15](https://github.com/art-ificum/artificum/releases/tag/windows-v1.0.15) was released on 2026-12-21. Earlier builds used a different numbering sequence. Use the release date and manifest to identify the latest download.
+The **authoritative version and checksum source** is the official release manifest: <https://artificumhub.com/api/release/latest>. This README does not duplicate a version number or checksum; use the live manifest and the download page as the source of truth. Earlier builds used a different numbering sequence.
 
-1. Download the Windows ZIP and open the [current release manifest](https://artificumhub.com/api/release/latest). Check the version, file size and SHA-256 for your download.
+1. Download the Windows ZIP from the [official download page](https://artificumhub.com/download/) and open the [current release manifest](https://artificumhub.com/api/release/latest). Check the version, file size and SHA-256 for your download.
 2. From the download folder, run the command below in PowerShell. If the digest differs, stop and check the release details. The current build is unsigned. A matching hash does not verify publisher identity.
 3. Extract the entire ZIP. Keep `Artificum.exe` and `_internal` together.
 4. Open `Artificum.exe`. Try the sample before signing in. Enter your email and the latest six-digit code to create or access your account.
@@ -32,7 +32,7 @@ Get-FileHash .\Artificum_Windows.zip -Algorithm SHA256
 
 ## Free and Pro
 
-Local invoice checks and Excel export are free and need no model key. Open **Subscription** from your profile for the current Pro offer. Pro currently costs US$19.90 once for lifetime access on up to three PCs, with periodic online verification and no automatic renewal.
+Local invoice checks and Excel export are free and need no model key. Sign in with an email code to use the free workspace. Pro is an optional one-time purchase for a lifetime membership made inside the app, with no automatic renewal. Current pricing and device activation management are shown in the app; manage activated PCs under **Account and devices**.
 
 Online AI requires your own API key. Your chosen provider receives relevant inputs and may charge for usage. Pro includes no model credits.
 
@@ -42,7 +42,7 @@ Online AI requires your own API key. Your chosen provider receives relevant inpu
 
 | Field | Value |
 | --- | --- |
-| Registered name | 昌乐县柯基电子商务服务部 (Changle County Keji E-Commerce Service Department) |
+| Registered name | 昌乐县柯基电子商务服务部 (Changle County Corgi E-Commerce Service Department) |
 | Business type | 个体工商户 (sole proprietorship) |
 | Unified social credit code | 92370725MAKMHF8F0Q |
 | Registered | 8 September 2026 |
