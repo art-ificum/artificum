@@ -2,7 +2,15 @@
 
 All notable changes to the Artificum desktop application. Versions follow `vMAJOR.MINOR.PATCH`.
 
-The authoritative current release, byte count and SHA-256 are published at <https://artificumhub.com/api/release/latest>. GitHub release notes are historical documentation and may lag behind the manifest.
+The authoritative current release, byte count and SHA-256 are published at <https://artificumhub.com/api/release/setup>. GitHub release notes are historical documentation and may lag behind the manifest.
+
+## Windows v1.1.0 - 2026-12-24
+
+- The official Windows download now opens a per-user Setup installer. No manual archive extraction is required.
+- Program files and local workspace data are stored separately. Uninstalling the app preserves workspace data.
+- The native installer and the Microsoft Store package have distinct release channels. GitHub distributes release documentation and links to the official installer.
+
+[Release notes and SHA-256](releases/windows-v1.1.0.md) | [Download](https://artificumhub.com/download/)
 
 ## Windows v1.0.17 - 2026-12-22
 
@@ -10,14 +18,14 @@ The authoritative current release, byte count and SHA-256 are published at <http
 - Stability fix: resolved a Microsoft .NET Framework message on exit.
 - Store launcher fix: verifies the bundled local models and version marker on first launch, repairs a missing or truncated bundled model, and does not reinitialize models on repeat launches.
 
-[Current release manifest](https://artificumhub.com/api/release/latest) · [Official Windows download](https://artificumhub.com/download/)
+[Current release manifest](https://artificumhub.com/api/release/setup) · [Official Windows download](https://artificumhub.com/download/)
 
 ## Windows v1.0.15 - 2026-12-21
 
 - Email sign-in now offers a new code when the previous one expires.
 - An incorrect verification code is selected for replacement automatically, and more pasted code formats are accepted.
 
-Historical entry. Current release manifest: <https://artificumhub.com/api/release/latest>
+Historical entry. Current release manifest: <https://artificumhub.com/api/release/setup>
 
 ## Windows v1.0.14 - 2026-12-21
 
@@ -25,11 +33,11 @@ Historical entry. Current release manifest: <https://artificumhub.com/api/releas
 - Improved email session saving on Windows and fixed a stalled Pro price display.
 - Open Subscription from your profile and Referrals from Settings.
 
-Historical entry. Current release manifest: <https://artificumhub.com/api/release/latest>
+Historical entry. Current release manifest: <https://artificumhub.com/api/release/setup>
 
 ## Earlier releases
 
-These historical entries use a different version sequence. Check the [current manifest](https://artificumhub.com/api/release/latest) before installing.
+These historical entries use a different version sequence. Check the [current manifest](https://artificumhub.com/api/release/setup) before installing.
 
 ## v1.0.35 - 2026-12-13
 
