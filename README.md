@@ -2,7 +2,7 @@
 
 # Artificum for Windows
 
-Artificum brings everyday office work together in one Windows workspace. Try it with five fictional invoices: flag a duplicate and a mismatched total, then export the three verified rows to Excel.
+Artificum is an AI office workspace for Windows. Prepare documents and PDFs, export data to Excel, turn meetings into action lists, and reuse workflows. Explore the examples below or download the desktop app.
 
 [Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/setup)
 
