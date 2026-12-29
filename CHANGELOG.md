@@ -4,6 +4,15 @@ All notable changes to the Artificum desktop application. Versions follow `vMAJO
 
 The authoritative current release, byte count and SHA-256 are published at <https://artificumhub.com/api/release/setup>. GitHub release notes are historical documentation and may lag behind the manifest.
 
+## Windows v1.2.0 - 2026-12-29
+
+- Combine CSV and Excel sheets and review rows with matching keys in an editable export.
+- Switch display languages while retaining work in progress.
+- Connect to a local Ollama model or opt in to Atlas for supported assistant tasks.
+- Try the five-invoice export without signing in.
+
+[Release notes and SHA-256](releases/windows-v1.2.0.md) | [Download](https://artificumhub.com/download/)
+
 ## Windows v1.1.0 - 2026-12-24
 
 - The official Windows download now opens a per-user Setup installer. No manual archive extraction is required.

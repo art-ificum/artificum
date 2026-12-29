@@ -4,7 +4,7 @@
 
 Artificum is an AI office workspace for Windows. Prepare documents and PDFs, export data to Excel, turn meetings into action lists, and reuse workflows. Explore the examples below or download the desktop app.
 
-[Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/setup)
+[Try the spreadsheet sample](https://artificumhub.com/merge/?utm_source=github&utm_medium=readme&utm_campaign=windows120) · [Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/setup)
 
 This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
 
@@ -12,6 +12,7 @@ This repository contains release documentation and issue tracking for a closed-s
 
 | Start with | Produce |
 | --- | --- |
+| Sales reports from several branches | One workbook with matching records and source row numbers |
 | Invoice PDFs or photos | An Excel ledger and a list of items to review |
 | Orders and payment records | A reconciliation report |
 | A meeting recording | Minutes and assigned follow-ups |
@@ -20,18 +21,22 @@ This repository contains release documentation and issue tracking for a closed-s
 ## Install Artificum for Windows
 
 1. On the [official download page](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=windows_setup), choose the Windows installer. It downloads **Artificum_Setup.exe**. No manual extraction is needed.
-2. Compare its size and SHA-256 with the [official Setup manifest](https://artificumhub.com/api/release/setup), following the [verification guide](docs/verify.md). The standalone installer is unsigned. If Windows blocks it or the hash does not match, stop; do not turn off Windows security. The [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P) is a separately distributed, signed option.
-3. Run the installer and open Artificum from Start. Preview the sample or sign in by email code to use your workspace and export the ledger.
+2. Compare its size and SHA-256 with the [official Setup manifest](https://artificumhub.com/api/release/setup), following the [verification guide](docs/verify.md). The standalone installer is unsigned. If Windows blocks it or the hash does not match, stop and keep Windows security enabled. The [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P) is a separately distributed, signed option.
+3. Run the installer and open Artificum from Start. Preview the sample or export the five-invoice sample without signing in. Sign in by email code to use your own files.
 
-The December 24 website release is **v1.1.0** for Windows 10/11 x64. The Store follows its own release schedule. [Release notes](releases/windows-v1.1.0.md).
+The website installer is **v1.2.0** for Windows 10/11 x64. The Microsoft Store has a separate release schedule. [Read the release notes](releases/windows-v1.2.0.md).
 
 ## Free and Pro
 
-Local invoice checks and Excel export are free and need no model key. Sign in with an email code to use the free workspace. Pro is an optional one-time purchase for a lifetime membership made inside the app, with no automatic renewal. Current pricing and device activation management are shown in the app; manage activated PCs under **Account and devices**.
+Try the example files in your browser or open the five sample invoices in the Windows app. After signing in, merge up to three files, three sheets and 1,000 rows per run for free. You can inspect duplicate groups before editing any source file.
 
-Local invoice checks do not require an AI key. If you use an online AI task, relevant inputs are sent to the selected provider. An authorized official session or configured screening credentials may also enable prompt screening. See the [privacy policy](https://artificumhub.com/privacy) for the data flow.
+For larger recurring jobs, Pro supports up to 60 files, 120 sheets and 50,000 rows per run, with reusable column mappings. A lifetime membership costs **US$19.90 once** for up to three PCs. There is no automatic renewal. Check the live offer in the app before you buy.
 
-[Installation guide](https://artificumhub.com/docs/install/) · [Terms](https://artificumhub.com/terms) · [Refund policy](https://artificumhub.com/refund)
+## AI and privacy
+
+Spreadsheet matching runs locally without an AI key. For supported text and Office drafts, choose a model connection or opt in to Artificum Atlas. Atlas sends the task online to the operator's model and uses Waffo to review requests and replies. Even a local model connection can require an online content check. Keep sensitive details out of prompts and review generated drafts before use. Provider charges may apply if you use your own external API.
+
+[Installation guide](https://artificumhub.com/docs/install/) · [Privacy](https://artificumhub.com/privacy) · [Terms](https://artificumhub.com/terms) · [Refund policy](https://artificumhub.com/refund)
 
 ## Publisher
 
