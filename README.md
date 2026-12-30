@@ -2,7 +2,7 @@
 
 # Artificum for Windows
 
-Artificum is a Windows workspace for Excel, PDFs, documents and meeting notes. Try a common reporting task in your browser first.
+Artificum is a Windows AI office assistant for everyday work. Draft documents, organize spreadsheets, work with PDFs and turn meeting notes into action lists.
 
 **[Check nine sample rows and export to Excel](https://artificumhub.com/merge/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121)** · No sign-in or installation required.
 
@@ -18,7 +18,7 @@ Select **Export Excel**. The **Merged** sheet has five rows. **Review** holds th
 
 Click **Choose files** to check your own data. The browser processes your spreadsheets on your device. The sample is replaced and your original files stay unchanged.
 
-[Get Artificum for Windows](https://artificumhub.com/download/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121) · [Try the invoice demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=invoice_check#product-demo) · [Verify the installer](https://artificumhub.com/api/release/setup)
+[Turn meeting notes into a task list](https://artificumhub.com/?utm_source=github&utm_medium=readme&utm_campaign=meeting_actions#product-demo) · [Get Artificum for Windows](https://artificumhub.com/download/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121) · [Verify the installer](https://artificumhub.com/api/release/setup)
 
 This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
 
@@ -27,26 +27,26 @@ This repository contains release documentation and issue tracking for a closed-s
 | Start with | Produce |
 | --- | --- |
 | Sales reports from several branches | One workbook with matching records and source row numbers |
+| Meeting notes | A list of tasks, owners and due dates |
 | Invoice PDFs or photos | An Excel ledger and a list of items to review |
-| Orders and payment records | A reconciliation report |
-| A meeting recording | Minutes and assigned follow-ups |
+| A draft and its source material | A list of statements to double-check before sharing |
 | Repeated office tasks | A workflow you can run again |
 
 ## Install Artificum for Windows
 
 1. On the [official download page](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=windows_setup), choose the Windows installer. It downloads **Artificum_Setup.exe**. No manual extraction is needed.
 2. Compare its size and SHA-256 with the [official Setup manifest](https://artificumhub.com/api/release/setup), following the [verification guide](docs/verify.md). The standalone installer is unsigned. If Windows blocks it or the hash does not match, stop and keep Windows security enabled. The [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P) is a separately distributed, signed option.
-3. Run the installer and open Artificum from Start. Preview the sample or export the five-invoice sample without signing in. Sign in by email code to use your own files.
+3. Run the installer and open Artificum from Start. Preview the built-in sample without signing in. Sign in by email code to use your own files.
 
 The website installer is **v1.2.1** for Windows 10/11 x64. The Microsoft Store has a separate release schedule. [Read the release notes](releases/windows-v1.2.1.md).
 
-## Check a draft before you share it
+## Who follows up after the meeting?
 
-Suppose one invoice has been paid and a second is still pending. In a supported Office draft, Artificum can flag a claim that the second invoice was paid. Compare each flagged line with the source record. Check names, units and dates even when no warning appears.
+In the [free meeting sample](https://artificumhub.com/?utm_source=github&utm_medium=readme&utm_campaign=meeting_actions#product-demo), nine items are out of stock. Lin will check inventory and Ning will confirm the new shipping date. Review the two tasks, choose **Run sample**, then **Export action CSV**. Open the file to see a task, owner and due date on each row. The sample uses fictional data.
 
 ## Free and Pro
 
-Try the example files in your browser or open the five sample invoices in the Windows app. After signing in, merge up to three files, three sheets and 1,000 rows per run for free. You can inspect duplicate groups before editing any source file.
+Try the spreadsheet and meeting examples in your browser without signing in. In the Windows app, sign in to merge up to three files, three sheets and 1,000 rows per run for free. You can inspect duplicate groups before editing any source file.
 
 For larger recurring jobs, Pro supports up to 60 files, 120 sheets and 50,000 rows per run, with reusable column mappings. A lifetime membership costs **US$19.90 once** for up to three PCs. There is no automatic renewal. Check the live offer in the app before you buy.
 
