@@ -2,46 +2,72 @@
 
 # Artificum
 
-Artificum is an **AI office assistant for Windows**. It gives you one workspace for everyday office work, from the material you start with to the finished work you share.
+**Artificum is an AI workspace for everyday office work on Windows.** Bring scattered notes, files and data together. Draft, review and deliver finished work, then reuse the steps next time.
 
-**[Download Artificum for Windows](https://artificumhub.com/download/?utm_source=gh_brand_121&utm_medium=readme&utm_campaign=artificum)** · [Visit the website](https://artificumhub.com/) · [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P)
+**[Download for Windows](https://artificumhub.com/download/?utm_source=gh_brand_121&utm_medium=readme&utm_campaign=artificum)** · [Explore Artificum](https://artificumhub.com/) · [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P)
 
-Windows 10 and 11 · x64 · Version 1.2.1
+Windows 10 and 11 · 64-bit (x64) · Version 1.2.1
 
-## Work with your own material
+## One project, from first notes to handoff
 
-Start with the files and notes you already have. Bring the information together, shape it into a draft and check the result against your sources. You decide what to keep, what to change and when it's ready to share.
+It’s Friday. Your team needs a project update. The decisions are in a meeting recording, the numbers are in two spreadsheets and the last changes are in your notes.
 
-Use the built-in tools on your PC for routine work. When you want help drafting or reviewing text, you can turn on AI for supported tasks.
+| Stage | What you can do in Artificum |
+| --- | --- |
+| Gather | Transcribe the recording, pull text from scans and bring the figures together. |
+| Draft | Turn your notes into a first draft. Use AI to help summarize decisions or write a brief. |
+| Review | Compare the figures with their sources, check names and deadlines, and edit the draft. |
+| Deliver | Export a Word brief, an Excel report, a slide deck or a PDF, depending on the task. You choose what to share. |
+| Repeat | Save recurring steps in a visual workflow. Next week, use fresh inputs and review the new results. |
 
-## Get started
-
-1. Choose the signed Microsoft Store version or download **Artificum_Setup.exe** from the official website.
-2. The website installer is unsigned. Follow the [verification guide](docs/verify.md) to compare its size and SHA-256 with the [official installer details](https://artificumhub.com/api/release/setup). If Windows blocks the installer or the values differ, stop and keep Windows security enabled.
-3. Open Artificum from the Start menu. You can explore the built-in preview without signing in. To work with your own files, sign in with a code sent to your email.
+Start with one task or combine several. [Explore 22 role guides](https://artificumhub.com/roles/) for work ranging from proposals and scheduling to business analysis and creative production.
 
 ## Free and Pro
 
-Start for free. A lifetime Pro licence costs **US$19.90 once** for up to three PCs, with no automatic renewal. Check the current offer in the app before buying.
+**Free** lets you explore a built-in sample before signing in. Sign in by email to work with your own files. Prepare documents, transcribe audio, check spreadsheets and export results with no expiry or watermark.
 
-<details>
-<summary>File merge limits</summary>
+**Pro** adds specialist roles for work such as proposals, business analysis and meeting minutes. It also supports larger batches and follow-up reports. A lifetime licence costs **US$19.90 once** for up to three PCs, with no automatic renewal. Check the offer in the app before buying.
 
-Each free run supports up to 3 files, 3 sheets and 1,000 rows. Pro supports up to 60 files, 120 sheets and 50,000 rows per run and lets you reuse column mappings.
+## Your files and your choice of AI
 
-</details>
+Local tools work without an AI key. Documents stay on your PC by default. For AI tasks, you can connect Ollama on your PC or use your own provider. Waffo may check requests and replies online even with a local model. External providers may charge separately.
 
-## AI and privacy
+With your consent, Artificum Atlas sends the current text you submit from the title bar to a model on the operator’s computer. Waffo screens the input and reply. Availability and daily limits apply. Keep private details out of prompts and review AI output before sharing.
 
-Some tools run locally without an AI key. For supported tasks, you can connect your own model or opt in to Artificum Atlas. Atlas sends tasks online to the operator's model. Waffo reviews requests and replies. Even a local model connection may require an online content check. External providers may charge for API use.
+## Get started
 
-Keep sensitive information out of prompts and review AI-generated work before using it.
+1. Choose the signed Microsoft Store build or download **Artificum_Setup.exe** from the official website.
+2. The website installer is unsigned. Follow the [verification guide](docs/verify.md) to compare its size and SHA-256 with the [official installer details](https://artificumhub.com/api/release/setup). If Windows warns you or the values differ, stop and keep Windows security enabled.
+3. Open Artificum from the Start menu. Explore a sample or sign in with an email code to start your own work.
 
 [Installation guide](https://artificumhub.com/docs/install/) · [Privacy](https://artificumhub.com/privacy) · [Terms](https://artificumhub.com/terms) · [Refund policy](https://artificumhub.com/refund)
 
+<details>
+<summary>简体中文 · Artificum 全流程 AI 办公工作台</summary>
+
+### 从零散资料到可以交付的成果
+
+Artificum 是一款面向 Windows 的全流程 AI 办公工作台。你可以在同一个工作台里整理资料、起草内容、核对细节、导出成果，再把常用步骤保存下来。
+
+以项目周报为例。先把会议录音转成文字，整理几份表格和手头的笔记。用 AI 协助起草进展说明，再对照原始资料核实数字、负责人和截止日期。根据任务导出 Word 简报、Excel 报表、演示文稿或 PDF。下周换一批资料，沿用保存好的工作流。
+
+[浏览 22 个岗位示例](https://artificumhub.com/zh/roles/)，看看怎样准备方案、安排生产、分析经营数据或制作内容。
+
+**免费版**可在登录前体验内置样例。用邮箱验证码登录后，即可处理自己的文档、录音和表格，导出成果。免费版长期可用，不加水印。
+
+**Pro** 增加方案撰写、经营分析、会议纪要等专业岗位，支持更大批量的处理和后续报告。终身会员一次付费 19.90 美元，最多用于 3 台电脑，不自动续费。购买前请核对软件内的实时报价和权益。
+
+文件默认保存在本机。本地工具无需 AI 密钥。连接本机 Ollama 时，Waffo 仍可能在线审核输入和回答。经你同意，Atlas 会把本次从标题栏提交的文字发送到运营方电脑处理，输入和回答由 Waffo 审核，受服务状态和每日额度限制。外部模型服务可能另行收费。
+
+微软商店提供签名安装包。官网安装包尚未签名，安装前请核对大小和 SHA-256。如果 Windows 提示风险或校验不符，请停止安装并保留安全防护。
+
+[中文官网](https://artificumhub.com/zh/) · [中文安装说明](https://artificumhub.com/zh/docs/install/)
+
+</details>
+
 ## About this repository
 
-Artificum is a closed-source desktop application. This repository provides [release notes](releases/windows-v1.2.1.md) and issue tracking. GitHub's automatic source archives contain documentation only.
+Artificum is a closed-source desktop application. This repository provides [release notes](releases/windows-v1.2.1.md) and issue tracking. GitHub’s automatic source archives contain documentation only.
 
 ## Publisher
 
