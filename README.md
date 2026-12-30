@@ -2,9 +2,23 @@
 
 # Artificum for Windows
 
-Artificum is an AI office workspace for Windows. Prepare documents and PDFs, export data to Excel, turn meetings into action lists, and reuse workflows. Explore the examples below or download the desktop app.
+Artificum is a Windows workspace for Excel, PDFs, documents and meeting notes. Try a common reporting task in your browser first.
 
-[Try the spreadsheet sample](https://artificumhub.com/merge/?utm_source=github&utm_medium=readme&utm_campaign=windows121) · [Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/setup)
+**[Check nine sample rows and export to Excel](https://artificumhub.com/merge/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121)** · No sign-in or installation required.
+
+Two stores sent overlapping CSV files. Which rows belong in the report?
+
+| Order ID | What the files say | What goes into Excel |
+| --- | --- | --- |
+| 0002 | Both show the same $80 order | Keep one copy and flag the duplicate. |
+| 0003 | One shows €25, the other €35 | Set both rows aside until someone confirms the amount. |
+| Missing | One row has no order ID | Flag it for review. |
+
+Select **Export Excel**. The **Merged** sheet has five rows. **Review** holds the other four. Open **All rows** to trace each entry to its original file and row number.
+
+Click **Choose files** to check your own data. The browser processes your spreadsheets on your device. The sample is replaced and your original files stay unchanged.
+
+[Get Artificum for Windows](https://artificumhub.com/download/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121) · [Try the invoice demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=invoice_check#product-demo) · [Verify the installer](https://artificumhub.com/api/release/setup)
 
 This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
 
