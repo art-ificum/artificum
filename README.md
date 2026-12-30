@@ -4,7 +4,7 @@
 
 Artificum is an AI office workspace for Windows. Prepare documents and PDFs, export data to Excel, turn meetings into action lists, and reuse workflows. Explore the examples below or download the desktop app.
 
-[Try the spreadsheet sample](https://artificumhub.com/merge/?utm_source=github&utm_medium=readme&utm_campaign=windows120) · [Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/setup)
+[Try the spreadsheet sample](https://artificumhub.com/merge/?utm_source=github&utm_medium=readme&utm_campaign=windows121) · [Try the browser demo](https://artificumhub.com/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first_export#product-demo) · [Download for Windows 10/11 x64](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=first_export) · [Authoritative release manifest](https://artificumhub.com/api/release/setup)
 
 This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
 
@@ -24,7 +24,11 @@ This repository contains release documentation and issue tracking for a closed-s
 2. Compare its size and SHA-256 with the [official Setup manifest](https://artificumhub.com/api/release/setup), following the [verification guide](docs/verify.md). The standalone installer is unsigned. If Windows blocks it or the hash does not match, stop and keep Windows security enabled. The [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P) is a separately distributed, signed option.
 3. Run the installer and open Artificum from Start. Preview the sample or export the five-invoice sample without signing in. Sign in by email code to use your own files.
 
-The website installer is **v1.2.0** for Windows 10/11 x64. The Microsoft Store has a separate release schedule. [Read the release notes](releases/windows-v1.2.0.md).
+The website installer is **v1.2.1** for Windows 10/11 x64. The Microsoft Store has a separate release schedule. [Read the release notes](releases/windows-v1.2.1.md).
+
+## Check a draft before you share it
+
+Suppose one invoice has been paid and a second is still pending. In a supported Office draft, Artificum can flag a claim that the second invoice was paid. Compare each flagged line with the source record. Check names, units and dates even when no warning appears.
 
 ## Free and Pro
 

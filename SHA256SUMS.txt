@@ -1,3 +1,3 @@
-# Standalone Windows Setup v1.2.0
+# Standalone Windows Setup v1.2.1
 # Current installer manifest https://artificumhub.com/api/release/setup
-25cf9702cbada7fa9528485c0b870bf90916d7fa475df716806580791d6e7a69  Artificum_Setup.exe
+3ca70d24534b2e8d046a887b4ead9c5178cede335eaa8a386b13cc550347c136  Artificum_Setup.exe

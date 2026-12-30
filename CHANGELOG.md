@@ -4,6 +4,15 @@ All notable changes to the Artificum desktop application. Versions follow `vMAJO
 
 The authoritative current release, byte count and SHA-256 are published at <https://artificumhub.com/api/release/setup>. GitHub release notes are historical documentation and may lag behind the manifest.
 
+## Windows v1.2.1 - 2026-12-30
+
+- Add Traditional Chinese labels to supported exported reports.
+- Flag more mismatches in Office drafts, including status changes across records and unsupported quantities.
+- Adjust the floating assistant's expand and collapse animation on high-refresh displays.
+- Keep device replies separate from document saves. Saving a draft still requires confirmation.
+
+[Release notes and SHA-256](releases/windows-v1.2.1.md) | [Download](https://artificumhub.com/download/)
+
 ## Windows v1.2.0 - 2026-12-29
 
 - Combine CSV and Excel sheets and review rows with matching keys in an editable export.
