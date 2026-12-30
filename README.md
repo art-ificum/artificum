@@ -2,7 +2,7 @@
 
 # Artificum
 
-**Artificum is an AI workspace for everyday office work on Windows.** Bring scattered notes, files and data together. Draft, review and deliver finished work, then reuse the steps next time.
+**Artificum is an AI workspace for everyday office work on Windows.** Gather your notes and files, analyze the data and create a first draft. Check the details against your sources, export the finished work and save the workflow for next time.
 
 **[Download for Windows](https://artificumhub.com/download/?utm_source=gh_brand_121&utm_medium=readme&utm_campaign=artificum)** · [Explore Artificum](https://artificumhub.com/) · [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P)
 
@@ -15,12 +15,12 @@ It’s Friday. Your team needs a project update. The decisions are in a meeting 
 | Stage | What you can do in Artificum |
 | --- | --- |
 | Gather | Transcribe the recording, pull text from scans and bring the figures together. |
-| Draft | Turn your notes into a first draft. Use AI to help summarize decisions or write a brief. |
+| Analyze and draft | Compare progress with last week’s plan. Ask AI to draft an update covering what changed, what’s on hold and who will follow up. |
 | Review | Compare the figures with their sources, check names and deadlines, and edit the draft. |
 | Deliver | Export a Word brief, an Excel report, a slide deck or a PDF, depending on the task. You choose what to share. |
 | Repeat | Save recurring steps in a visual workflow. Next week, use fresh inputs and review the new results. |
 
-Start with one task or combine several. [Explore 22 role guides](https://artificumhub.com/roles/) for work ranging from proposals and scheduling to business analysis and creative production.
+[Explore other projects](https://artificumhub.com/roles/), from writing a proposal to planning a production schedule or analyzing business performance.
 
 ## Free and Pro
 
@@ -47,11 +47,11 @@ With your consent, Artificum Atlas sends the current text you submit from the ti
 
 ### 从零散资料到可以交付的成果
 
-Artificum 是一款面向 Windows 的全流程 AI 办公工作台。你可以在同一个工作台里整理资料、起草内容、核对细节、导出成果，再把常用步骤保存下来。
+Artificum 是一款面向 Windows 的全流程 AI 办公工作台。把零散的文件和笔记整理好，分析数据、起草内容，核对原始资料后导出成果。常用的步骤可以保存为工作流，下次接着用。
 
-以项目周报为例。先把会议录音转成文字，整理几份表格和手头的笔记。用 AI 协助起草进展说明，再对照原始资料核实数字、负责人和截止日期。根据任务导出 Word 简报、Excel 报表、演示文稿或 PDF。下周换一批资料，沿用保存好的工作流。
+以项目周报为例。先把会议录音转成文字，整理几份表格和手头的笔记。对照上周的计划分析进度，请 AI 帮你起草周报，写清有哪些变化、哪里卡住了、谁来跟进。再回到原始资料，核实数字、负责人和截止日期。根据任务导出 Word 简报、Excel 报表、演示文稿或 PDF。下周换一批资料，沿用保存好的工作流。
 
-[浏览 22 个岗位示例](https://artificumhub.com/zh/roles/)，看看怎样准备方案、安排生产、分析经营数据或制作内容。
+撰写方案、安排生产或分析经营数据时，也可以参考这些[项目实例](https://artificumhub.com/zh/roles/)。
 
 **免费版**可在登录前体验内置样例。用邮箱验证码登录后，即可处理自己的文档、录音和表格，导出成果。免费版长期可用，不加水印。
 
