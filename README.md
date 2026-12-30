@@ -1,60 +1,47 @@
 <p align="center"><img src="assets/icon-256.png" width="112" height="112" alt="Artificum icon"></p>
 
-# Artificum for Windows
+# Artificum
 
-Artificum is a Windows AI office assistant for everyday work. Draft documents, organize spreadsheets, work with PDFs and turn meeting notes into action lists.
+Artificum is an **AI office assistant for Windows**. It gives you one workspace for everyday office work, from the material you start with to the finished work you share.
 
-**[Check nine sample rows and export to Excel](https://artificumhub.com/merge/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121)** · No sign-in or installation required.
+**[Download Artificum for Windows](https://artificumhub.com/download/?utm_source=gh_brand_121&utm_medium=readme&utm_campaign=artificum)** · [Visit the website](https://artificumhub.com/) · [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P)
 
-Two stores sent overlapping CSV files. Which rows belong in the report?
+Windows 10 and 11 · x64 · Version 1.2.1
 
-| Order ID | What the files say | What goes into Excel |
-| --- | --- | --- |
-| 0002 | Both show the same $80 order | Keep one copy and flag the duplicate. |
-| 0003 | One shows €25, the other €35 | Set both rows aside until someone confirms the amount. |
-| Missing | One row has no order ID | Flag it for review. |
+## Work with your own material
 
-Select **Export Excel**. The **Merged** sheet has five rows. **Review** holds the other four. Open **All rows** to trace each entry to its original file and row number.
+Start with the files and notes you already have. Bring the information together, shape it into a draft and check the result against your sources. You decide what to keep, what to change and when it's ready to share.
 
-Click **Choose files** to check your own data. The browser processes your spreadsheets on your device. The sample is replaced and your original files stay unchanged.
+Use the built-in tools on your PC for routine work. When you want help drafting or reviewing text, you can turn on AI for supported tasks.
 
-[Turn meeting notes into a task list](https://artificumhub.com/?utm_source=github&utm_medium=readme&utm_campaign=meeting_actions#product-demo) · [Get Artificum for Windows](https://artificumhub.com/download/?utm_source=gh_orders_121&utm_medium=readme&utm_campaign=order_check_121) · [Verify the installer](https://artificumhub.com/api/release/setup)
+## Get started
 
-This repository contains release documentation and issue tracking for a closed-source desktop application. Get the Windows app from the official download page. GitHub’s automatic source archives contain documentation only.
-
-## What can I do with it?
-
-| Start with | Produce |
-| --- | --- |
-| Sales reports from several branches | One workbook with matching records and source row numbers |
-| Meeting notes | A list of tasks, owners and due dates |
-| Invoice PDFs or photos | An Excel ledger and a list of items to review |
-| A draft and its source material | A list of statements to double-check before sharing |
-| Repeated office tasks | A workflow you can run again |
-
-## Install Artificum for Windows
-
-1. On the [official download page](https://artificumhub.com/download/?utm_source=github&utm_medium=readme&utm_campaign=windows_setup), choose the Windows installer. It downloads **Artificum_Setup.exe**. No manual extraction is needed.
-2. Compare its size and SHA-256 with the [official Setup manifest](https://artificumhub.com/api/release/setup), following the [verification guide](docs/verify.md). The standalone installer is unsigned. If Windows blocks it or the hash does not match, stop and keep Windows security enabled. The [Microsoft Store](https://apps.microsoft.com/detail/9PJTRQMDMP9P) is a separately distributed, signed option.
-3. Run the installer and open Artificum from Start. Preview the built-in sample without signing in. Sign in by email code to use your own files.
-
-The website installer is **v1.2.1** for Windows 10/11 x64. The Microsoft Store has a separate release schedule. [Read the release notes](releases/windows-v1.2.1.md).
-
-## Who follows up after the meeting?
-
-In the [free meeting sample](https://artificumhub.com/?utm_source=github&utm_medium=readme&utm_campaign=meeting_actions#product-demo), nine items are out of stock. Lin will check inventory and Ning will confirm the new shipping date. Review the two tasks, choose **Run sample**, then **Export action CSV**. Open the file to see a task, owner and due date on each row. The sample uses fictional data.
+1. Choose the signed Microsoft Store version or download **Artificum_Setup.exe** from the official website.
+2. The website installer is unsigned. Follow the [verification guide](docs/verify.md) to compare its size and SHA-256 with the [official installer details](https://artificumhub.com/api/release/setup). If Windows blocks the installer or the values differ, stop and keep Windows security enabled.
+3. Open Artificum from the Start menu. You can explore the built-in preview without signing in. To work with your own files, sign in with a code sent to your email.
 
 ## Free and Pro
 
-Try the spreadsheet and meeting examples in your browser without signing in. In the Windows app, sign in to merge up to three files, three sheets and 1,000 rows per run for free. You can inspect duplicate groups before editing any source file.
+Start for free. A lifetime Pro licence costs **US$19.90 once** for up to three PCs, with no automatic renewal. Check the current offer in the app before buying.
 
-For larger recurring jobs, Pro supports up to 60 files, 120 sheets and 50,000 rows per run, with reusable column mappings. A lifetime membership costs **US$19.90 once** for up to three PCs. There is no automatic renewal. Check the live offer in the app before you buy.
+<details>
+<summary>File merge limits</summary>
+
+Each free run supports up to 3 files, 3 sheets and 1,000 rows. Pro supports up to 60 files, 120 sheets and 50,000 rows per run and lets you reuse column mappings.
+
+</details>
 
 ## AI and privacy
 
-Spreadsheet matching runs locally without an AI key. For supported text and Office drafts, choose a model connection or opt in to Artificum Atlas. Atlas sends the task online to the operator's model and uses Waffo to review requests and replies. Even a local model connection can require an online content check. Keep sensitive details out of prompts and review generated drafts before use. Provider charges may apply if you use your own external API.
+Some tools run locally without an AI key. For supported tasks, you can connect your own model or opt in to Artificum Atlas. Atlas sends tasks online to the operator's model. Waffo reviews requests and replies. Even a local model connection may require an online content check. External providers may charge for API use.
+
+Keep sensitive information out of prompts and review AI-generated work before using it.
 
 [Installation guide](https://artificumhub.com/docs/install/) · [Privacy](https://artificumhub.com/privacy) · [Terms](https://artificumhub.com/terms) · [Refund policy](https://artificumhub.com/refund)
+
+## About this repository
+
+Artificum is a closed-source desktop application. This repository provides [release notes](releases/windows-v1.2.1.md) and issue tracking. GitHub's automatic source archives contain documentation only.
 
 ## Publisher
 
